@@ -1,4 +1,36 @@
-# Akari — Read the light
+<p align="center">
+  <img src="docs/banner.svg" alt="Akari banner" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Manga-E0A458?style=for-the-badge" alt="Category">
+  <img src="https://img.shields.io/badge/Stack-Next.js-5B8C85?style=for-the-badge" alt="Stack">
+  <img src="https://img.shields.io/badge/Author-fanom-A855F7?style=for-the-badge" alt="Author">
+</p>
+
+<h1 align="center">Akari</h1>
+<p align="center"><strong>Read the light — a minimalist, paper-toned manga reader on Next.js 15.</strong></p>
+
+<p align="center">
+  <a href="#use-cases"><b>Use cases</b></a> ·
+  <a href="https://github.com/fanomdev/akari"><b>Repository</b></a> ·
+  <a href="https://github.com/fanomdev"><b>More by FANOM</b></a>
+</p>
+
+---
+
+<p align="center">
+  <img src="docs/logo.svg" alt="Akari logo" width="72">
+</p>
+
+<h2 align="center" id="use-cases">Use cases</h2>
+
+- **Read comfortably** — Warm paper tones, a serif display face and a floating frosted-glass tab dock.
+- **Switch providers** — Cooren is the default; MangaDex and mangahook stay behind MANGA_PROVIDER.
+- **Pick up where you left off** — History and chapter resolution work through the app’s headless reader.
+- **Deploy with no backend** — The Vercel build uses serverless functions and image proxies — no sidecar required.
+
+---
 
 A clean, minimalist manga reader built with **Next.js 15** (App Router, JavaScript).
 Dark, warm, paper-toned UI with a floating frosted-glass tab dock and a serif display face.
